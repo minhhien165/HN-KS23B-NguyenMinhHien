@@ -1,0 +1,60 @@
+<odoo>
+
+    <!-- ACTIONS -->
+    <record id="action_booking" model="ir.actions.act_window">
+        <field name="name">Đặt phòng</field>
+        <field name="res_model">hotel.booking</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_customer" model="ir.actions.act_window">
+        <field name="name">Khách hàng</field>
+        <field name="res_model">hotel.customer</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_room" model="ir.actions.act_window">
+        <field name="name">Phòng</field>
+        <field name="res_model">hotel.room</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_room_type" model="ir.actions.act_window">
+        <field name="name">Loại phòng</field>
+        <field name="res_model">hotel.room.type</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_service" model="ir.actions.act_window">
+        <field name="name">Dịch vụ</field>
+        <field name="res_model">hotel.service</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="menu_hotel_root" name="Quản lý Khách sạn"/>
+
+    <menuitem id="menu_reception" name="Lễ tân"
+              parent="menu_hotel_root"/>
+    <menuitem id="menu_booking" name="Đặt phòng"
+              parent="menu_reception"
+              action="action_booking"/>
+    <menuitem id="menu_customer" name="Khách hàng"
+              parent="menu_reception"
+              action="action_customer"/>
+
+    <menuitem id="menu_room_mgmt" name="Quản lý Phòng"
+              parent="menu_hotel_root"/>
+    <menuitem id="menu_room" name="Phòng"
+              parent="menu_room_mgmt"
+              action="action_room"/>
+
+    <menuitem id="menu_config" name="Cấu hình"
+              parent="menu_hotel_root"/>
+    <menuitem id="menu_room_type" name="Loại phòng"
+              parent="menu_config"
+              action="action_room_type"/>
+    <menuitem id="menu_service" name="Dịch vụ"
+              parent="menu_config"
+              action="action_service"/>
+
+</odoo>

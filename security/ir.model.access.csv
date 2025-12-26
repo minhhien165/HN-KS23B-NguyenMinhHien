@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_room_manager,room manager,model_hotel_room,hotel_manager.group_hotel_manager,1,1,1,1
+access_room_recep,room recep,model_hotel_room,hotel_manager.group_hotel_receptionist,1,0,0,0
+
+access_room_type_manager,room type manager,model_hotel_room_type,hotel_manager.group_hotel_manager,1,1,1,1
+access_room_type_recep,room type recep,model_hotel_room_type,hotel_manager.group_hotel_receptionist,1,0,0,0
+
+access_service_manager,service manager,model_hotel_service,hotel_manager.group_hotel_manager,1,1,1,1
+access_service_recep,service recep,model_hotel_service,hotel_manager.group_hotel_receptionist,1,0,0,0
+
+access_customer_manager,customer manager,model_hotel_customer,hotel_manager.group_hotel_manager,1,1,1,1
+access_customer_recep,customer recep,model_hotel_customer,hotel_manager.group_hotel_receptionist,1,1,1,0
+
+access_booking_manager,booking manager,model_hotel_booking,hotel_manager.group_hotel_manager,1,1,1,1
+access_booking_recep,booking recep,model_hotel_booking,hotel_manager.group_hotel_receptionist,1,1,1,0
